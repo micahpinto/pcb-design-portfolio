@@ -125,9 +125,6 @@ The more specific rules sit above the general one, so they take priority.
 
 ---
 
-## Safety
-
-This board switches **mains voltage**, which can kill. Only wire mains loads if you are qualified to, with the power disconnected, and inside a closed enclosure. Nylon screws and standoffs are recommended for mounting.
 
 
 ## Tools
