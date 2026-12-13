@@ -1,8 +1,7 @@
 # 8-Channel Relay Card
 An 8-channel relay board that lets a microcontroller switch mains-powered devices on and off, up to 5 A each. Each channel has a status LED and a screw terminal for connecting the load. Designed in Altium.
 
-**Status:** PCB layout complete, DRC passed with no electrical errors. 3D component models and Gerber files in progress.
-
+**Status:** PCB layout complete, DRC passed with no electrical errors.
 ![3D view, top](images/8ch_relaycard_top.png)
 
 ---
